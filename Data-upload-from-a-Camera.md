@@ -46,21 +46,45 @@ For Camera with id 12, 2 counts with their corresponding timestamps when they we
 
 
 
-```json
-{     
-<object_id>: {         
-        "avg_width": <float>, 
-        "avg_height": <float>,
-        "started_at': <ISO-8601 timestamp string>,
-        "locations": [{
-            "x": <pixel coordinate in int>,
-            "y": <pixel coordinate in int>,
-            "timestamp": <ISO-8601 timestamp string>
-            }, {
-            "x": <pixel coordinate in int>,
-            "y": <pixel coordinate in int>,
-            "timestamp": <ISO-8601 timestamp string>
-        }], 
-     }
+```
+<camera_id>: {     
+        <object_id>: {         
+                "avg_width": <float>, 
+                "avg_height": <float>,
+                "started_at': <ISO-8601 timestamp string>,
+                "locations": [{
+                    "x": <pixel coordinate in int>,
+                    "y": <pixel coordinate in int>,
+                    "timestamp": <ISO-8601 timestamp string>
+                    }, {
+                    "x": <pixel coordinate in int>,
+                    "y": <pixel coordinate in int>,
+                    "timestamp": <ISO-8601 timestamp string>
+                }], 
+             }
+        }
 }
 ```
+
+
+```
+"12": {     
+        "1": {         
+                "avg_width": 3.0, 
+                "avg_height": 7.0,
+                "started_at': 2016-09-28T21:27:22Z,
+                "locations": [{
+                    "x": 1000,
+                    "y": 1000,
+                    "timestamp": 2016-09-28T21:28:22Z
+                    }, {
+                    "x": 1500,
+                    "y": 1000,
+                    "timestamp": 2016-09-28T21:29:22Z
+                }], 
+             }
+        }
+}
+```
+
+The above example is a track upload for a camera with ids 12 respectively. 
