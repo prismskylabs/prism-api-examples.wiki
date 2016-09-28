@@ -37,14 +37,20 @@ For Camera with id 12, 2 counts with their corresponding timestamps when they we
 
 | Name               | Format  | Description |
 |--------------------|---------|-------------|
-| object_id          | string  | Unique identifier for an Object in a Camera View |
-| timestamp_list          | list  | List of ISO-8601 timestamps where a count was recorded |
+| camera_id          | string  | Unique identifier for Cameras |
+| object_id          | string  | Unique identifier for an Object in a Camera view |
+| avg_width          | float  | Width of object |
+| avg_height          | float  | Height of object |
+| started_at          | string  | ISO-8601 formatted  |
+| locations  | list | List of dictionaries with x, y coordinates and the timestamp of when the object was recorded
 
 
+
+```json
 {     
 <object_id>: {         
         "avg_width": <float>, 
-       "avg_height": <float>,
+        "avg_height": <float>,
         "started_at': <ISO-8601 timestamp string>,
         "locations": [{
             "x": <pixel coordinate in int>,
@@ -57,3 +63,4 @@ For Camera with id 12, 2 counts with their corresponding timestamps when they we
         }], 
      }
 }
+```
